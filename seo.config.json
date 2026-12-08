@@ -1,0 +1,61 @@
+{
+  "siteUrl": "https://calculator.vimodes.com",
+  "siteName": "Hesaplama Uzmanı",
+  "lang": "tr",
+  "locale": "tr_TR",
+  "applicationCategory": "UtilitiesApplication",
+  "routes": [
+    {
+      "path": "/",
+      "title": "Online Hesaplama Araçları: Yaş, Burç, İdeal Kilo, Mesafe | Hesaplama Uzmanı",
+      "h1": "Online Hesaplama Araçları",
+      "description": "Ücretsiz online hesaplama araçları: yaş hesaplama, burç ve yükselen burç hesaplama, ideal kilo, kaç gün oldu ve şehirler arası mesafe hesaplama tek yerde.",
+      "intro": "Günlük hayatınızı kolaylaştıracak pratik ve ücretsiz hesaplama araçları. Kayıt gerektirmez, tarayıcınızda anında çalışır."
+    },
+    {
+      "path": "/yas-hesaplama",
+      "title": "Yaş Hesaplama: Kaç Yaşındayım? Yıl, Ay, Gün | Hesaplama Uzmanı",
+      "h1": "Yaş Hesaplama",
+      "description": "Doğum tarihinizi girin, tam yaşınızı yıl, ay ve gün olarak anında öğrenin. Ücretsiz online yaş hesaplama aracı.",
+      "intro": "Doğum tarihinize göre tam yaşınızı yıl, ay ve gün cinsinden hesaplayın.",
+      "faq": [
+        { "q": "Yaş nasıl hesaplanır?", "a": "Bugünün tarihinden doğum tarihiniz çıkarılır; sonuç tamamlanan yıl, ay ve gün olarak gösterilir." }
+      ]
+    },
+    {
+      "path": "/burc-hesaplama",
+      "title": "Burç Hesaplama: Doğum Tarihine Göre Burcum Ne? | Hesaplama Uzmanı",
+      "h1": "Burç Hesaplama",
+      "description": "Doğum tarihinize göre güneş burcunuzu anında öğrenin. Burç tarihleri ve özellikleriyle ücretsiz burç hesaplama.",
+      "intro": "Doğum gününüzü seçin, güneş burcunuzu ve burcunuzun tarih aralığını hemen görün."
+    },
+    {
+      "path": "/ideal-kilo-hesaplama",
+      "title": "İdeal Kilo Hesaplama: Boy ve Cinsiyete Göre | Hesaplama Uzmanı",
+      "h1": "İdeal Kilo Hesaplama",
+      "description": "Boyunuza ve cinsiyetinize göre ideal kilonuzu hesaplayın. Ücretsiz, hızlı ve kayıt gerektirmeyen ideal kilo hesaplama aracı.",
+      "intro": "Boyunuzu ve cinsiyetinizi girin, Devine formülüne göre ideal kilonuzu öğrenin."
+    },
+    {
+      "path": "/yukselen-burc-hesaplama",
+      "title": "Yükselen Burç Hesaplama: Doğum Saatine Göre | Hesaplama Uzmanı",
+      "h1": "Yükselen Burç Hesaplama",
+      "description": "Doğum tarihi ve saatinize göre yükselen burcunuzu öğrenin. Ücretsiz online yükselen burç hesaplama aracı.",
+      "intro": "Doğum tarihinizi ve saatinizi girin, yükselen burcunuzu anında hesaplayın."
+    },
+    {
+      "path": "/kac-gun-oldu",
+      "title": "Kaç Gün Oldu? İki Tarih Arası Gün Hesaplama | Hesaplama Uzmanı",
+      "h1": "Kaç Gün Oldu?",
+      "description": "Belirli bir tarihten bugüne kaç gün, hafta ve ay geçtiğini hesaplayın. Ücretsiz gün sayacı ve tarih farkı hesaplama.",
+      "intro": "Bir tarih seçin; o günden bu yana geçen gün sayısını anında görün."
+    },
+    {
+      "path": "/mesafe-hesaplama",
+      "title": "Mesafe Hesaplama: İki Şehir Arası Kuş Uçuşu Kaç Km? | Hesaplama Uzmanı",
+      "h1": "Şehirler Arası Mesafe Hesaplama",
+      "description": "İki şehir arasındaki kuş uçuşu mesafeyi kilometre olarak hesaplayın. Ücretsiz online şehirler arası mesafe hesaplama aracı.",
+      "intro": "Başlangıç ve varış şehrini seçin, iki şehir arasındaki kuş uçuşu mesafeyi kilometre olarak öğrenin."
+    }
+  ]
+}

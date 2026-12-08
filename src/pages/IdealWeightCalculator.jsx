@@ -16,7 +16,7 @@ const IdealWeightCalculator = () => {
 
     return (
         <div className="card" style={{ maxWidth: '600px', margin: '0 auto' }}>
-            <h2 style={{ textAlign: 'center', marginBottom: '2rem' }}>İdeal Kilo Hesaplama</h2>
+            <h1 style={{ textAlign: 'center', marginBottom: '2rem' }}>İdeal Kilo Hesaplama</h1>
 
             <InputGroup
                 label="Boyunuz (cm)"
