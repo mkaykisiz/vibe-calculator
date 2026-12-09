@@ -1,9 +1,11 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import SeoUpdater from './SeoUpdater';
 
 const Layout = ({ children }) => {
     return (
         <div className="app-container">
+            <SeoUpdater />
             <nav className="navbar">
                 <div className="container nav-content">
                     <Link to="/" className="nav-logo">
@@ -25,7 +27,7 @@ const Layout = ({ children }) => {
 
             <footer className="footer">
                 <div className="container">
-                    <p>© 2024 Hesaplama Uzmanı. Tüm hakları saklıdır.</p>
+                    <p>© {new Date().getFullYear()} Hesaplama Uzmanı · <a href="https://www.vimodes.com/">Vimodes</a> araçlarından biri. Tüm hakları saklıdır.</p>
                 </div>
             </footer>
         </div>

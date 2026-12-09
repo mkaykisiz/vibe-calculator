@@ -15,7 +15,7 @@ const AgeCalculator = () => {
 
     return (
         <div className="card" style={{ maxWidth: '600px', margin: '0 auto' }}>
-            <h2 style={{ textAlign: 'center', marginBottom: '2rem' }}>Yaş Hesaplama</h2>
+            <h1 style={{ textAlign: 'center', marginBottom: '2rem' }}>Yaş Hesaplama</h1>
 
             <InputGroup
                 label="Doğum Tarihiniz"

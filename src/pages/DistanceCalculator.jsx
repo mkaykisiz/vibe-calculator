@@ -22,7 +22,7 @@ const DistanceCalculator = () => {
 
     return (
         <div className="card" style={{ maxWidth: '600px', margin: '0 auto' }}>
-            <h2 style={{ textAlign: 'center', marginBottom: '2rem' }}>Mesafe Hesaplama</h2>
+            <h1 style={{ textAlign: 'center', marginBottom: '2rem' }}>Mesafe Hesaplama</h1>
 
             <div className="grid grid-cols-1 md:grid-cols-2" style={{ gap: '1rem' }}>
                 <InputGroup

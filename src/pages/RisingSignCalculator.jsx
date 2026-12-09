@@ -24,7 +24,7 @@ const RisingSignCalculator = () => {
 
     return (
         <div className="card" style={{ maxWidth: '600px', margin: '0 auto' }}>
-            <h2 style={{ textAlign: 'center', marginBottom: '2rem' }}>Yükselen Burç Hesaplama</h2>
+            <h1 style={{ textAlign: 'center', marginBottom: '2rem' }}>Yükselen Burç Hesaplama</h1>
 
             <InputGroup
                 label="Doğum Tarihi"
