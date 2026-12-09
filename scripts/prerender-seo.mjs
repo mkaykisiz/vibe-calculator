@@ -6,6 +6,9 @@
  * JSON-LD and a crawlable static fallback inside #root (React's createRoot
  * replaces it on load). Also writes dist/sitemap.xml and dist/robots.txt.
  *
+ * Tags carry data-rh="true" so react-helmet-async (if used) replaces them
+ * instead of adding duplicates on the client.
+ *
  * Why: without this, deep links like /some-tool return Vercel 404 and every
  * page shares the same generic <title>, so Google cannot index the tools.
  */
@@ -88,18 +91,18 @@ function render(route) {
   const image = config.ogImage || `${urlFor('/')}vibemodes.svg`;
   const head = [
     `<title>${esc(title)}</title>`,
-    `<meta name="description" content="${esc(route.description)}" />`,
-    `<link rel="canonical" href="${url}" />`,
-    `<meta property="og:type" content="website" />`,
-    `<meta property="og:site_name" content="${esc(config.siteName)}" />`,
-    `<meta property="og:locale" content="${esc(config.locale || 'tr_TR')}" />`,
-    `<meta property="og:title" content="${esc(title)}" />`,
-    `<meta property="og:description" content="${esc(route.description)}" />`,
-    `<meta property="og:url" content="${url}" />`,
-    `<meta property="og:image" content="${image}" />`,
-    `<meta name="twitter:card" content="summary_large_image" />`,
-    `<meta name="twitter:title" content="${esc(title)}" />`,
-    `<meta name="twitter:description" content="${esc(route.description)}" />`,
+    `<meta name="description" content="${esc(route.description)}" data-rh="true" />`,
+    `<link rel="canonical" href="${url}" data-rh="true" />`,
+    `<meta property="og:type" content="website" data-rh="true" />`,
+    `<meta property="og:site_name" content="${esc(config.siteName)}" data-rh="true" />`,
+    `<meta property="og:locale" content="${esc(config.locale || 'tr_TR')}" data-rh="true" />`,
+    `<meta property="og:title" content="${esc(title)}" data-rh="true" />`,
+    `<meta property="og:description" content="${esc(route.description)}" data-rh="true" />`,
+    `<meta property="og:url" content="${url}" data-rh="true" />`,
+    `<meta property="og:image" content="${image}" data-rh="true" />`,
+    `<meta name="twitter:card" content="summary_large_image" data-rh="true" />`,
+    `<meta name="twitter:title" content="${esc(title)}" data-rh="true" />`,
+    `<meta name="twitter:description" content="${esc(route.description)}" data-rh="true" />`,
     `<script type="application/ld+json">${jsonLd(route)}</script>`,
   ].join('\n    ');
 
