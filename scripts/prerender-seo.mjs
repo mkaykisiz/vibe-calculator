@@ -50,7 +50,7 @@ function jsonLd(route) {
     operatingSystem: 'Any',
     browserRequirements: 'Requires JavaScript',
     isAccessibleForFree: true,
-    offers: { '@type': 'Offer', price: '0', priceCurrency: 'TRY' },
+    offers: { '@type': 'Offer', price: '0', priceCurrency: config.currency || 'TRY' },
   });
   if (route.path !== '/') {
     graph.push({
